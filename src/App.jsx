@@ -25,7 +25,7 @@ function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#FFFAF2] font-nohemi">
+    <div className="min-h-screen bg-[#FFFAF2] font-nohemi overflow-x-hidden">
       <Navbar />
       <Hero />
       <ServiceCards />
