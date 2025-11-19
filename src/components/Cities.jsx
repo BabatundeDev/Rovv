@@ -1,5 +1,7 @@
 import { MapPin } from 'lucide-react'
 
+import citiesImage from '../assets/images/cities-operate.png'
+
 const cities = [
   { name: 'Lagos' },
   { name: 'Abuja' },
@@ -33,7 +35,7 @@ export default function Cities() {
           >
             <div className="absolute inset-0 flex items-center justify-center">
               <img 
-                src="src/assets/images/cities-operate.png" 
+                src={citiesImage} 
                 alt="" 
                 className="w-full h-full object-contain rounded-3xl"
               />

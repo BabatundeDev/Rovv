@@ -2,6 +2,10 @@ import { useEffect } from "react";
 import ScrollReveal from "scrollreveal";
 import { CheckCircle } from 'lucide-react'
 
+import heroImage from '../assets/images/hero-image.png'
+import heroSmall from '../assets/images/hero-small.png'
+
+
 export default function Hero() {
 
   useEffect(() => {
@@ -52,7 +56,7 @@ export default function Hero() {
             </button>
 
             <div className="flex items-center gap-2 text-sm text-gray-700 transition-opacity duration-700">
-              <img src="src/assets/images/hero-small.png" alt="hero-car" className='rounded-xl w-5 h-5' />
+              <img src={heroSmall} alt="hero-car" className='rounded-xl w-5 h-5' />
               <span className="font-semibold text-orange-400">10,000+</span> 
               <span className='font-semibold'>Rides completed</span>
             </div>
@@ -61,7 +65,7 @@ export default function Hero() {
           {/* Right Image Section */}
           <div className="relative h-[400px] lg:h-[500px] rounded-2xl overflow-hidden hero-img transition-all duration-700">
             <img
-              src="src/assets/images/hero-image.png"
+              src={heroImage}
               alt="Couple walking toward luxury car"
               className="object-cover w-full h-full transition-transform duration-700 hover:scale-105"
             />

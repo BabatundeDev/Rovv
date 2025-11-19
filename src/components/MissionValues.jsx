@@ -1,6 +1,12 @@
 import { useEffect } from "react";
 import ScrollReveal from "scrollreveal";
 
+// Import all images properly
+import rovImage from '../assets/images/rov-image.png';
+import ourMissionImage from '../assets/images/our-mission-image.png';
+import valuesImage from '../assets/images/values-image.png';
+import aboutBackground from '../assets/images/Aboutus-background.png';
+
 export default function MissionValues() {
 
   useEffect(() => {
@@ -43,11 +49,11 @@ export default function MissionValues() {
       <section
         className="relative w-full min-h-screen flex items-center justify-center px-4 sm:px-6 lg:px-12 mv-fade"
         style={{
-          backgroundImage: "url('src/assets/images/Aboutus-background.png')",
+          backgroundImage: `url(${aboutBackground})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
-        }}>
-
+        }}
+      >
         {/* Floating Button */}
         <div className="absolute top-12 left-1/2 transform -translate-x-1/2">
           <button className="bg-black text-white text-xs font-semibold px-4 py-1.5 rounded-full mv-badge">
@@ -75,7 +81,7 @@ export default function MissionValues() {
           <div className="flex justify-center">
             <div className="w-full max-w-xs sm:max-w-sm lg:max-w-md h-[250px] sm:h-[350px] lg:h-[400px] rounded-3xl overflow-hidden mv-image">
               <img
-                src="src/assets/images/rov-image.png"
+                src={rovImage}
                 alt="3D abstract shape"
                 className="object-cover w-full h-full"
               />
@@ -98,7 +104,7 @@ export default function MissionValues() {
             {/* Image */}
             <div className="relative h-[400px] rounded-3xl overflow-hidden order-2 lg:order-1 mv-image-left">
               <img
-                src="src/assets/images/our-mission-image.png"
+                src={ourMissionImage}
                 alt="Happy passengers"
                 className="object-cover w-full h-full"
               />
@@ -141,7 +147,7 @@ export default function MissionValues() {
             {/* Image */}
             <div className="relative h-[400px] rounded-3xl overflow-hidden mv-image">
               <img
-                src="src/assets/images/values-image.png"
+                src={valuesImage}
                 alt="Smiling people"
                 className="object-cover w-full h-full"
               />

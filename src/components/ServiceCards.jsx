@@ -1,32 +1,38 @@
 import { useEffect } from "react";
 import ScrollReveal from "scrollreveal";
 
+import rideImage from '../assets/images/ride-image.png';
+import deliveryImage from '../assets/images/delivery-image.png';
+import carRentalImage from '../assets/images/car-rentals-image.png';
+import fleetManagementImage from '../assets/images/fleet-management.png';
+
 const services = [
   {
     title: "Rides",
     description: "Get a ride in minutes. Easy, simple, safe and affordable.",
-    image: "src/assets/images/ride-image.png",
+    image: rideImage,
     badge: "ROVV app",
   },
   {
     title: "Delivery",
     description: "Get anything you want, from items to food and groceries.",
-    image: "src/assets/images/delivery-image.png",
+    image: deliveryImage,
     badge: "ROVV app",
   },
   {
     title: "Car rental",
     description: "Rent a car with or without a driver with a flexible business model.",
-    image: "src/assets/images/car-rentals-image.png",
+    image: carRentalImage,
     badge: "ROVV app",
   },
   {
     title: "Fleet management",
     description: "Discover, finance and manage your fleet with end-to-end support.",
-    image: "src/assets/images/fleet-management.png",
+    image: fleetManagementImage,
     badge: "ROVV app",
   },
 ];
+
 
 export default function ServiceCards() {
 
