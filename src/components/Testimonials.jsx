@@ -5,21 +5,21 @@ import { ChevronLeft, ChevronRight, Star } from 'lucide-react'
 
 const testimonials = [
   {
-    text: "ROVV truly made my daily trips easier! I love the ease and simplicity of scheduling rides. The pricing is fair, and the app feels safe with all the driver verification and tracking features. I recommend ROVV to everyone!",
+    text: "RideX truly made my daily trips easier! I love the ease and simplicity of scheduling rides. The pricing is fair, and the app feels safe with all the driver verification and tracking features. I recommend RideX to everyone!",
     name: 'Adé Adebayo',
-    role: 'Daily ROVV Rider',
+    role: 'Daily RideX Rider',
     image: 'https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=400&q=80',
     rating: 5
   },
   {
-    text: "As a driver, ROVV has been a game-changer for me. Fair earnings, flexible hours, and quick payouts make it worth it. The support team is always there when I need help. I'm proud to be part of the ROVV community!",
+    text: "As a driver, RideX has been a game-changer for me. Fair earnings, flexible hours, and quick payouts make it worth it. The support team is always there when I need help. I'm proud to be part of the RideX community!",
     name: 'Chioma Okafor',
-    role: 'ROVV Driver',
+    role: 'RideX Driver',
     image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80',
     rating: 5
   },
   {
-    text: "The fleet management feature is incredible! Managing multiple vehicles has never been easier. ROVV provides end-to-end support and transparent tracking. It's revolutionizing how we run our business.",
+    text: "The fleet management feature is incredible! Managing multiple vehicles has never been easier. RideX provides end-to-end support and transparent tracking. It's revolutionizing how we run our business.",
     name: 'Kwame Mensah',
     role: 'Fleet Owner',
     image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80',
@@ -47,7 +47,7 @@ export default function Testimonials() {
             What Our Users Are Saying
           </h2>
           <p className="text-black text-lg max-w-2xl mx-auto font-semibold">
-            Hear from riders and drivers who've made ROVV part of their everyday journeys
+            Hear from riders and drivers who've made RideX part of their everyday journeys
           </p>
         </div>
 

@@ -1,8 +1,8 @@
 "use client"
-import R from '../assets/icons/R.svg'
-import O from '../assets/icons/O.svg'
-import V from '../assets/icons/V.svg'
-import V2 from '../assets/icons/V-2.svg'
+// import R from '../assets/icons/R.svg'
+// import O from '../assets/icons/O.svg'
+// import V from '../assets/icons/V.svg'
+// import V2 from '../assets/icons/V-2.svg'
 
 import { useState } from 'react'
 import { Menu, X } from 'lucide-react'
@@ -16,12 +16,13 @@ export default function Navbar() {
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center">
             <a href="/" className="text-2xl font-bold text-purple-700">
-              <div className="flex items-center gap-1">
+              <h1>RideX</h1>
+              {/* <div className="flex items-center gap-1">
                 <img src={R} alt="R" className="w-6 h-6" />
                 <img src={O} alt="O" className="w-6 h-6" />
                 <img src={V} alt="V" className="w-6 h-6" />
                 <img src={V2} alt="V2" className="w-6 h-6" />
-              </div>
+              </div> */}
             </a>
           </div>
 

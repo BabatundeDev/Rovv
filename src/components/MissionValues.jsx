@@ -70,7 +70,7 @@ export default function MissionValues() {
               Building the Future of Seamless Transportation
             </h3>
             <p className="text-gray-700 text-base sm:text-lg lg:text-xl max-w-md font-medium">
-              ROVV is a modern mobility platform built to make movement simple, safe and accessible for everyone. From city rides and intercity travel to fast delivery and reliable vehicle services.
+              RideX is a modern mobility platform built to make movement simple, safe and accessible for everyone. From city rides and intercity travel to fast delivery and reliable vehicle services.
             </p>
             <button className="bg-purple-700 hover:bg-purple-800 text-white text-sm sm:text-base lg:text-lg px-4 sm:px-6 lg:px-8 py-2 sm:py-3 lg:py-4 rounded-lg font-medium transition duration-300">
               Download the app
@@ -95,7 +95,7 @@ export default function MissionValues() {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-8">
             <span className="inline-block bg-black text-white text-xs font-semibold px-4 py-1.5 rounded-full mv-badge">
-              Why ROVV
+              Why RideX
             </span>
           </div>
 
@@ -137,7 +137,7 @@ export default function MissionValues() {
                 Values
               </h2>
               <p className="text-gray-600 text-lg">
-                Fair earnings, care for drivers, full transparency. At ROVV, we put people and communities first, delivering exceptional mobility and empowering the everyday.
+                Fair earnings, care for drivers, full transparency. At RideX, we put people and communities first, delivering exceptional mobility and empowering the everyday.
               </p>
               <button className="bg-purple-700 hover:bg-purple-800 text-white px-6 py-3 rounded-lg font-medium transition-colors">
                 Learn more

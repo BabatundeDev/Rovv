@@ -11,25 +11,25 @@ const services = [
     title: "Rides",
     description: "Get a ride in minutes. Easy, simple, safe and affordable.",
     image: rideImage,
-    badge: "ROVV app",
+    badge: "RideX app",
   },
   {
     title: "Delivery",
     description: "Get anything you want, from items to food and groceries.",
     image: deliveryImage,
-    badge: "ROVV app",
+    badge: "RideX app",
   },
   {
     title: "Car rental",
     description: "Rent a car with or without a driver with a flexible business model.",
     image: carRentalImage,
-    badge: "ROVV app",
+    badge: "RideX app",
   },
   {
     title: "Fleet management",
     description: "Discover, finance and manage your fleet with end-to-end support.",
     image: fleetManagementImage,
-    badge: "ROVV app",
+    badge: "RideX app",
   },
 ];
 
@@ -66,10 +66,10 @@ export default function ServiceCards() {
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-8">
           <span className="inline-block bg-black text-white text-xs font-semibold px-4 py-1.5 rounded-full mb-4">
-            ROVV app
+            RideX app
           </span>
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">
-            Every journey, one ROVV app
+            Every journey, one RideX app
           </h2>
         </div>
 

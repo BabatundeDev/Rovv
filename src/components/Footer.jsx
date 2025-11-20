@@ -21,7 +21,7 @@ export default function Footer() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
             {/* Column 1 */}
             <div>
-              <h3 className="text-2xl font-bold text-orange-500 mb-4">ROVV</h3>
+              <h3 className="text-2xl font-bold text-orange-500 mb-4">RideX</h3>
               <ul className="space-y-2 text-sm text-white/80">
                 <li>About Us</li>
                 <li>Our Mission</li>
@@ -34,8 +34,8 @@ export default function Footer() {
             <div>
               <h4 className="font-semibold mb-4">Services</h4>
               <ul className="space-y-2 text-sm text-white/80">
-                <li><a href="#" className="hover:text-white transition-colors">Ride with ROVV</a></li>
-                <li><a href="#" className="hover:text-white transition-colors">Drive with ROVV</a></li>
+                <li><a href="#" className="hover:text-white transition-colors">Ride with RideX</a></li>
+                <li><a href="#" className="hover:text-white transition-colors">Drive with RideX</a></li>
                 <li><a href="#" className="hover:text-white transition-colors">Car Rentals</a></li>
                 <li><a href="#" className="hover:text-white transition-colors">Fleet Management</a></li>
               </ul>
@@ -67,7 +67,7 @@ export default function Footer() {
 
           {/* Footer Bottom */}
           <div className="border-t border-white/20 pt-6 flex flex-col md:flex-row justify-between items-center text-sm text-white/70">
-            <p>Copyright © 2025 ROVV. All rights reserved.</p>
+            <p>Copyright © 2025 RideX. All rights reserved.</p>
             <div className="flex gap-6 mt-4 md:mt-0">
               <a href="#" className="hover:text-white transition-colors">Terms & Conditions</a>
               <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>

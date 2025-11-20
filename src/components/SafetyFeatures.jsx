@@ -39,7 +39,7 @@ export default function SafetyFeatures() {
 
           <div className="text-center mb-12">
             <span className="inline-block bg-black text-white text-xs font-semibold px-4 py-1.5 rounded-full">
-              ROVV
+              RideX
             </span>
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mt-6">
               Your safety comes first
@@ -55,7 +55,7 @@ export default function SafetyFeatures() {
                   Safety you can feel in every ride
                 </h3>
                 <p className="text-purple-100 text-base sm:text-lg leading-relaxed">
-                  We're committed to delivering safe, fair, and high-quality rides—with verified drivers, transparent pricing, and a 5-star culture engineered into the ROVV experience.
+                  We're committed to delivering safe, fair, and high-quality rides—with verified drivers, transparent pricing, and a 5-star culture engineered into the RideX experience.
                 </p>
                 <button className="bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-lg font-medium transition">
                   Learn more

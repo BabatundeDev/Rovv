@@ -5,27 +5,27 @@ import { ChevronDown } from 'lucide-react'
 
 const faqs = [
   {
-    question: 'How does ROVV work?',
+    question: 'How does RideX work?',
     answer:
-      'ROVV connects riders with nearby approved drivers through a super-easy to use App. Create an account, choose your ride or delivery option from Bikes, Cars, Delivery or Car Rentals, and confirm your pick-up and drop-off details. You will be connected to the nearest driver who will come to get you. You can pay via cash or your digital wallet.',
+      'RideX connects riders with nearby approved drivers through a super-easy to use App. Create an account, choose your ride or delivery option from Bikes, Cars, Delivery or Car Rentals, and confirm your pick-up and drop-off details. You will be connected to the nearest driver who will come to get you. You can pay via cash or your digital wallet.',
   },
   {
-    question: 'How do I become a ROVV driver?',
+    question: 'How do I become a RideX driver?',
     answer:
-      'To become a ROVV driver, download the ROVV Driver app, complete the registration process with your vehicle documents and driver license, pass our verification checks, and you are ready to start earning. We provide full training and support to help you get started.',
+      'To become a RideX driver, download the RideX Driver app, complete the registration process with your vehicle documents and driver license, pass our verification checks, and you are ready to start earning. We provide full training and support to help you get started.',
   },
   {
     question: 'Can I schedule a ride ahead of time?',
     answer:
-      'Yes, you can schedule rides in advance through the ROVV app. Simply select your pickup time when booking, and we will ensure a driver is assigned to you at your chosen time. This feature is perfect for airport trips, important meetings, or any planned journey.',
+      'Yes, you can schedule rides in advance through the RideX app. Simply select your pickup time when booking, and we will ensure a driver is assigned to you at your chosen time. This feature is perfect for airport trips, important meetings, or any planned journey.',
   },
   {
-    question: 'How are fares calculated on ROVV?',
+    question: 'How are fares calculated on RideX?',
     answer:
-      'ROVV uses transparent, distance-based pricing. Your fare is calculated based on the distance traveled, time of day, and current demand. You will always see the estimated fare before confirming your ride, with no hidden charges. We offer flexible payment options including cash and digital wallets.',
+      'RideX uses transparent, distance-based pricing. Your fare is calculated based on the distance traveled, time of day, and current demand. You will always see the estimated fare before confirming your ride, with no hidden charges. We offer flexible payment options including cash and digital wallets.',
   },
   {
-    question: 'What safety measures does ROVV provide?',
+    question: 'What safety measures does RideX provide?',
     answer:
       'Safety is our top priority. All drivers are verified and background-checked. Every ride includes real-time GPS tracking, in-app emergency support, and a safety rating system. You can share your trip details with trusted contacts and access 24/7 customer support for any concerns.',
   },

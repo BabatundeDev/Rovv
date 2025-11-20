@@ -40,7 +40,7 @@ export default function AppDownload() {
                 Experience Smarter Mobility on the Go
               </h3>
               <p className="text-purple-100 text-sm sm:text-base max-w-md">
-                ROVV gives you control, comfort, and choice, all from one app. Book rides, bid your price, track drivers in real time, and enjoy safe, fair, and flexible mobility wherever you are.
+                RideX gives you control, comfort, and choice, all from one app. Book rides, bid your price, track drivers in real time, and enjoy safe, fair, and flexible mobility wherever you are.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4">
